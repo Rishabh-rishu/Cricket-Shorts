@@ -2158,5 +2158,65 @@
     "dhash": "7978546465f59494",
     "role": "trophy",
     "timestamp": "2026-11-28 20:29:50"
+  },
+  {
+    "video_id": "unusual_international_cricket_incidents",
+    "topic": "3 Bizarre International Cricket Incidents",
+    "scene_idx": 0,
+    "scene_name": "Opening Hook",
+    "player_name": "3 Bizarre International Cricket Incidents",
+    "file_path": "/home/runner/work/Cricket-Shorts/Cricket-Shorts/assets/stadium_beams_clean.jpg",
+    "filename": "stadium_beams_clean.jpg",
+    "dhash": "ece8ececf0f8f0f0",
+    "role": "stadium",
+    "timestamp": "2026-11-29 20:48:04"
+  },
+  {
+    "video_id": "unusual_international_cricket_incidents",
+    "topic": "3 Bizarre International Cricket Incidents",
+    "scene_idx": 1,
+    "scene_name": "Player Hero Poster",
+    "player_name": "Hansie Cronje",
+    "file_path": "/home/runner/work/Cricket-Shorts/Cricket-Shorts/assets/player_portraits/hansie_cronje.jpg",
+    "filename": "hansie_cronje.jpg",
+    "dhash": "dcb0f0c991f97834",
+    "role": "hero",
+    "timestamp": "2026-11-29 20:48:04"
+  },
+  {
+    "video_id": "unusual_international_cricket_incidents",
+    "topic": "3 Bizarre International Cricket Incidents",
+    "scene_idx": 2,
+    "scene_name": "Record Stats",
+    "player_name": "Trevor Chappell",
+    "file_path": "/home/runner/work/Cricket-Shorts/Cricket-Shorts/assets/player_portraits/ab_de_villiers.jpg",
+    "filename": "ab_de_villiers.jpg",
+    "dhash": "72d0d2c211305868",
+    "role": "action",
+    "timestamp": "2026-11-29 20:48:04"
+  },
+  {
+    "video_id": "unusual_international_cricket_incidents",
+    "topic": "3 Bizarre International Cricket Incidents",
+    "scene_idx": 3,
+    "scene_name": "Leaderboard",
+    "player_name": "Bishan Singh Bedi",
+    "file_path": "/home/runner/work/Cricket-Shorts/Cricket-Shorts/assets/player_portraits/bishan_singh_bedi.jpg",
+    "filename": "bishan_singh_bedi.jpg",
+    "dhash": "d35b8985cb4f9f17",
+    "role": "portrait",
+    "timestamp": "2026-11-29 20:48:04"
+  },
+  {
+    "video_id": "unusual_international_cricket_incidents",
+    "topic": "3 Bizarre International Cricket Incidents",
+    "scene_idx": 4,
+    "scene_name": "Outro & Debate",
+    "player_name": "Historic Trophy",
+    "file_path": "/home/runner/work/Cricket-Shorts/Cricket-Shorts/assets/icc_world_cup_trophy.jpg",
+    "filename": "icc_world_cup_trophy.jpg",
+    "dhash": "7978546465f59494",
+    "role": "trophy",
+    "timestamp": "2026-11-29 20:48:04"
   }
 ]
