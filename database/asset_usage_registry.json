@@ -2278,5 +2278,65 @@
     "dhash": "7978546465f59494",
     "role": "trophy",
     "timestamp": "2026-12-04 15:17:35"
+  },
+  {
+    "video_id": "3_unbelievable_cricket_facts_that_are_true",
+    "topic": "3 Unbelievable But True Cricket Facts",
+    "scene_idx": 0,
+    "scene_name": "Opening Hook",
+    "player_name": "3 Unbelievable But True Cricket Facts",
+    "file_path": "/home/runner/work/Cricket-Shorts/Cricket-Shorts/assets/stadium_beams_clean.jpg",
+    "filename": "stadium_beams_clean.jpg",
+    "dhash": "ece8ececf0f8f0f0",
+    "role": "stadium",
+    "timestamp": "2026-12-04 21:07:26"
+  },
+  {
+    "video_id": "3_unbelievable_cricket_facts_that_are_true",
+    "topic": "3 Unbelievable But True Cricket Facts",
+    "scene_idx": 1,
+    "scene_name": "Player Hero Poster",
+    "player_name": "Alec Stewart",
+    "file_path": "/home/runner/work/Cricket-Shorts/Cricket-Shorts/assets/player_portraits/alec_stewart.jpg",
+    "filename": "alec_stewart.jpg",
+    "dhash": "5476ce9e9da93172",
+    "role": "hero",
+    "timestamp": "2026-12-04 21:07:26"
+  },
+  {
+    "video_id": "3_unbelievable_cricket_facts_that_are_true",
+    "topic": "3 Unbelievable But True Cricket Facts",
+    "scene_idx": 2,
+    "scene_name": "Record Stats",
+    "player_name": "Sanath Jayasuriya",
+    "file_path": "/home/runner/work/Cricket-Shorts/Cricket-Shorts/assets/player_portraits/sanath_jayasuriya.jpg",
+    "filename": "sanath_jayasuriya.jpg",
+    "dhash": "304e4ecc0f6b7352",
+    "role": "action",
+    "timestamp": "2026-12-04 21:07:26"
+  },
+  {
+    "video_id": "3_unbelievable_cricket_facts_that_are_true",
+    "topic": "3 Unbelievable But True Cricket Facts",
+    "scene_idx": 3,
+    "scene_name": "Leaderboard",
+    "player_name": "Wasim Akram",
+    "file_path": "/home/runner/work/Cricket-Shorts/Cricket-Shorts/assets/player_portraits/wasim_akram.jpg",
+    "filename": "wasim_akram.jpg",
+    "dhash": "8e33293397debbaf",
+    "role": "portrait",
+    "timestamp": "2026-12-04 21:07:26"
+  },
+  {
+    "video_id": "3_unbelievable_cricket_facts_that_are_true",
+    "topic": "3 Unbelievable But True Cricket Facts",
+    "scene_idx": 4,
+    "scene_name": "Outro & Debate",
+    "player_name": "Historic Trophy",
+    "file_path": "/home/runner/work/Cricket-Shorts/Cricket-Shorts/assets/icc_world_cup_trophy.jpg",
+    "filename": "icc_world_cup_trophy.jpg",
+    "dhash": "7978546465f59494",
+    "role": "trophy",
+    "timestamp": "2026-12-04 21:07:26"
   }
 ]
