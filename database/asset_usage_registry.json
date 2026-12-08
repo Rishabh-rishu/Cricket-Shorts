@@ -2458,5 +2458,65 @@
     "dhash": "7978546465f59494",
     "role": "trophy",
     "timestamp": "2026-12-08 02:35:40"
+  },
+  {
+    "video_id": "rare_bowling_batting_records_unbroken",
+    "topic": "3 Unbelievable Rare Cricket Records",
+    "scene_idx": 0,
+    "scene_name": "Opening Hook",
+    "player_name": "3 Unbelievable Rare Cricket Records",
+    "file_path": "/home/runner/work/Cricket-Shorts/Cricket-Shorts/assets/stadium_beams_clean.jpg",
+    "filename": "stadium_beams_clean.jpg",
+    "dhash": "ece8ececf0f8f0f0",
+    "role": "stadium",
+    "timestamp": "2026-12-08 18:56:51"
+  },
+  {
+    "video_id": "rare_bowling_batting_records_unbroken",
+    "topic": "3 Unbelievable Rare Cricket Records",
+    "scene_idx": 1,
+    "scene_name": "Player Hero Poster",
+    "player_name": "Charles Bannerman",
+    "file_path": "/home/runner/work/Cricket-Shorts/Cricket-Shorts/assets/player_portraits/charles_bannerman.jpg",
+    "filename": "charles_bannerman.jpg",
+    "dhash": "cdb6a765e4b878d3",
+    "role": "hero",
+    "timestamp": "2026-12-08 18:56:51"
+  },
+  {
+    "video_id": "rare_bowling_batting_records_unbroken",
+    "topic": "3 Unbelievable Rare Cricket Records",
+    "scene_idx": 2,
+    "scene_name": "Record Stats",
+    "player_name": "Courtney Walsh",
+    "file_path": "/home/runner/work/Cricket-Shorts/Cricket-Shorts/assets/player_portraits/courtney_walsh.jpg",
+    "filename": "courtney_walsh.jpg",
+    "dhash": "4b1d9fdad6f6b2b6",
+    "role": "action",
+    "timestamp": "2026-12-08 18:56:51"
+  },
+  {
+    "video_id": "rare_bowling_batting_records_unbroken",
+    "topic": "3 Unbelievable Rare Cricket Records",
+    "scene_idx": 3,
+    "scene_name": "Leaderboard",
+    "player_name": "Jason Gillespie",
+    "file_path": "/home/runner/work/Cricket-Shorts/Cricket-Shorts/assets/player_portraits/jason_gillespie.jpg",
+    "filename": "jason_gillespie.jpg",
+    "dhash": "c0c40c1cb2533195",
+    "role": "portrait",
+    "timestamp": "2026-12-08 18:56:51"
+  },
+  {
+    "video_id": "rare_bowling_batting_records_unbroken",
+    "topic": "3 Unbelievable Rare Cricket Records",
+    "scene_idx": 4,
+    "scene_name": "Outro & Debate",
+    "player_name": "Historic Trophy",
+    "file_path": "/home/runner/work/Cricket-Shorts/Cricket-Shorts/assets/icc_world_cup_trophy.jpg",
+    "filename": "icc_world_cup_trophy.jpg",
+    "dhash": "7978546465f59494",
+    "role": "trophy",
+    "timestamp": "2026-12-08 18:56:51"
   }
 ]
