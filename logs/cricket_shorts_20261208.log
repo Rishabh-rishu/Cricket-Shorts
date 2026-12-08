@@ -103,3 +103,34 @@
 2026-12-08 18:57:33,907 [INFO] cricket_shorts.main: ✓ Topic 'rare_bowling_batting_records_unbroken' published live and persisted to registry & ledger: vxXa_C0KKxg
 2026-12-08 18:57:33,908 [INFO] cricket_shorts.main: V3 Short '3 Unbelievable Rare Cricket Records' produced. YouTube Status: Successfully scheduled on YouTube: https://youtube.com/shorts/vxXa_C0KKxg
 2026-12-08 18:57:33,923 [INFO] cricket_shorts.main: Daily production cycle completed. 1/1 shorts generated.
+2026-12-08 23:39:39,395 [INFO] cricket_shorts.storyboard: Google Gemini API client initialized successfully.
+2026-12-08 23:39:39,395 [INFO] cricket_shorts.main: Starting broadcast production run for 1 unique cricket shorts.
+2026-12-08 23:39:39,395 [INFO] cricket_shorts.main: --- Selecting Unique Topic for Short 1/1 ---
+2026-12-08 23:39:39,396 [INFO] cricket_shorts.dedup_engine: Deduplication Engine: 39 published topics, 0 reserved.
+2026-12-08 23:39:39,396 [INFO] cricket_shorts.dedup_engine: All curated collections have been published or reserved. Triggering dynamic AI topic generator.
+2026-12-08 23:39:39,396 [INFO] cricket_shorts.main: All curated collections published or reserved. Triggering Gemini 3.8 Flash AI research engine...
+2026-12-08 23:39:39,397 [INFO] cricket_shorts.script_v3: Invoking Gemini 3.8 Flash for AI Topic Research (Attempt 1/3)...
+2026-12-08 23:39:39,411 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-08 23:40:26,992 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 200 OK"
+2026-12-08 23:40:27,011 [INFO] cricket_shorts.script_v3: ✓ Successfully generated topic using SDK (gemini-3.8-flash)
+2026-12-08 23:40:27,071 [WARNING] cricket_shorts.dedup_engine: Topic '3 Unbreakable Batting and Bowling Feats' REJECTED: [LEXICAL_SIMILARITY] High keyword overlap (0.45) with topic '3 Unbelievable Rare Cricket Records'.
+2026-12-08 23:40:27,071 [WARNING] cricket_shorts.script_v3: Attempt 1 rejected by dedup engine: [LEXICAL_SIMILARITY] High keyword overlap (0.45) with topic '3 Unbelievable Rare Cricket Records'. (similarity: 0.45). Retrying...
+2026-12-08 23:40:27,071 [INFO] cricket_shorts.script_v3: Invoking Gemini 3.8 Flash for AI Topic Research (Attempt 2/3)...
+2026-12-08 23:40:27,079 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-08 23:40:54,351 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 200 OK"
+2026-12-08 23:40:54,352 [INFO] cricket_shorts.script_v3: ✓ Successfully generated topic using SDK (gemini-3.8-flash)
+2026-12-08 23:40:54,418 [WARNING] cricket_shorts.dedup_engine: Topic '3 Rarest Batting and Bowling World Records' REJECTED: [LEXICAL_SIMILARITY] High keyword overlap (0.50) with topic '3 Rarest Batting and Bowling Records'.
+2026-12-08 23:40:54,418 [WARNING] cricket_shorts.script_v3: Attempt 2 rejected by dedup engine: [LEXICAL_SIMILARITY] High keyword overlap (0.50) with topic '3 Rarest Batting and Bowling Records'. (similarity: 0.50). Retrying...
+2026-12-08 23:40:54,418 [INFO] cricket_shorts.script_v3: Invoking Gemini 3.8 Flash for AI Topic Research (Attempt 3/3)...
+2026-12-08 23:40:54,426 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-08 23:40:57,690 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-08 23:40:57,691 [WARNING] cricket_shorts.script_v3: google-genai SDK call for gemini-3.8-flash (try 1/2) failed: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}. Retrying with backoff...
+2026-12-08 23:40:59,702 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-08 23:41:59,969 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 200 OK"
+2026-12-08 23:41:59,971 [INFO] cricket_shorts.script_v3: ✓ Successfully generated topic using SDK (gemini-3.8-flash)
+2026-12-08 23:42:00,018 [WARNING] cricket_shorts.dedup_engine: Topic '3 Rarest Batting and Bowling Records' REJECTED: [EXACT_TITLE_MATCH] Title '3 rarest batting and bowling records' exactly matches published topic.
+2026-12-08 23:42:00,018 [WARNING] cricket_shorts.script_v3: Attempt 3 rejected by dedup engine: [EXACT_TITLE_MATCH] Title '3 rarest batting and bowling records' exactly matches published topic. (similarity: 1.00). Retrying...
+2026-12-08 23:42:00,018 [ERROR] cricket_shorts.script_v3: Failed to generate unique AI topic after 3 attempts.
+2026-12-08 23:42:00,018 [ERROR] cricket_shorts.main: Failed to generate unique AI topic. Aborting production run to prevent duplicate publishing.
+2026-12-08 23:42:00,018 [INFO] cricket_shorts.main: Daily production cycle completed. 0/1 shorts generated.
+2026-12-08 23:42:00,036 [CRITICAL] cricket_shorts.main: Production pipeline failed to produce the requested short.
