@@ -41,3 +41,45 @@
 2026-12-10 03:25:31,089 [INFO] cricket_shorts.main: ✓ Topic 'surprising_world_cup_facts_history' published live and persisted to registry & ledger: OgBzP9_OA6U
 2026-12-10 03:25:31,089 [INFO] cricket_shorts.main: V3 Short '3 Shocking World Cup Facts' produced. YouTube Status: Successfully scheduled on YouTube: https://youtube.com/shorts/OgBzP9_OA6U
 2026-12-10 03:25:31,105 [INFO] cricket_shorts.main: Daily production cycle completed. 1/1 shorts generated.
+2026-12-10 23:15:30,083 [INFO] cricket_shorts.storyboard: Google Gemini API client initialized successfully.
+2026-12-10 23:15:30,083 [INFO] cricket_shorts.main: Starting broadcast production run for 1 unique cricket shorts.
+2026-12-10 23:15:30,083 [INFO] cricket_shorts.main: --- Selecting Unique Topic for Short 1/1 ---
+2026-12-10 23:15:30,084 [INFO] cricket_shorts.dedup_engine: Deduplication Engine: 41 published topics, 0 reserved.
+2026-12-10 23:15:30,084 [INFO] cricket_shorts.dedup_engine: All curated collections have been published or reserved. Triggering dynamic AI topic generator.
+2026-12-10 23:15:30,084 [INFO] cricket_shorts.main: All curated collections published or reserved. Triggering Gemini 3.8 Flash AI research engine...
+2026-12-10 23:15:30,085 [INFO] cricket_shorts.script_v3: Invoking Gemini 3.8 Flash for AI Topic Research (Attempt 1/3)...
+2026-12-10 23:15:30,102 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-10 23:16:14,125 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 200 OK"
+2026-12-10 23:16:14,131 [INFO] cricket_shorts.script_v3: ✓ Successfully generated topic using SDK (gemini-3.8-flash)
+2026-12-10 23:16:14,209 [INFO] cricket_shorts.dedup_engine: Topic '3 Mind-Blowing Facts About Cricket Legends' PASSED duplicate check (Max similarity: 0.34).
+2026-12-10 23:16:14,209 [INFO] cricket_shorts.script_v3: ✓ AI-generated topic '3 Mind-Blowing Facts About Cricket Legends' passed all deduplication checks!
+2026-12-10 23:16:14,222 [INFO] cricket_shorts.main: --- Producing Daily Broadcast Short 1/1: '3_unbelievable_legendary_cricketer_facts' ('3 Mind-Blowing Facts About Cricket Legends') ---
+2026-12-10 23:16:14,222 [INFO] cricket_shorts.main: Starting V3 3-Connected-Facts production for collection '3_unbelievable_legendary_cricketer_facts'...
+2026-12-10 23:16:14,233 [INFO] cricket_shorts.v3_engine: ==================================================================
+2026-12-10 23:16:14,233 [INFO] cricket_shorts.v3_engine: PRODUCTION V3 RENDERER: Starting Broadcast Pipeline for '3 Mind-Blowing Facts About Cricket Legends'
+2026-12-10 23:16:14,233 [INFO] cricket_shorts.v3_engine: ==================================================================
+2026-12-10 23:16:14,234 [INFO] cricket_shorts.v3_engine: Broadcast Theme: 'Crimson Obsidian' | Required Jersey Format: 'ODI'
+2026-12-10 23:16:14,234 [INFO] cricket_shorts.v3_engine: Synthesizing 5-segment narration (116 words)...
+2026-12-10 23:16:29,734 [INFO] cricket_shorts.voice: Edge-TTS synthesized successfully: /home/runner/work/Cricket-Shorts/Cricket-Shorts/output/run_v3_3_unbelievable_legendary_cricketer_facts_20261210_231614/raw_voice.mp3
+2026-12-10 23:16:29,734 [INFO] cricket_shorts.audio: Processing voice audio: /home/runner/work/Cricket-Shorts/Cricket-Shorts/output/run_v3_3_unbelievable_legendary_cricketer_facts_20261210_231614/raw_voice.mp3 -> /home/runner/work/Cricket-Shorts/Cricket-Shorts/output/run_v3_3_unbelievable_legendary_cricketer_facts_20261210_231614/voice_normalized.aac
+2026-12-10 23:16:30,826 [INFO] cricket_shorts.audio: Processed voice audio ready. Duration: 45.95s
+2026-12-10 23:16:30,826 [INFO] cricket_shorts.v3_engine: Voice synthesized & normalized to -16 LUFS. Total duration: 45.95s
+2026-12-10 23:16:31,699 [INFO] cricket_shorts.asset_registry: Registered 5 unique assets to persistent database (/home/runner/work/Cricket-Shorts/Cricket-Shorts/database/asset_usage_registry.json).
+2026-12-10 23:16:31,699 [INFO] cricket_shorts.v3_engine: Asset uniqueness status: APPROVED. PASSED: All scene visuals are 100% unique.
+2026-12-10 23:16:31,699 [INFO] cricket_shorts.v3_engine: Generating 5 full-screen broadcast graphics...
+2026-12-10 23:16:34,569 [INFO] cricket_shorts.v3_engine: ✓ All 5 broadcast scene graphics successfully rendered.
+2026-12-10 23:16:34,569 [INFO] cricket_shorts.v3_engine: Rendering 5 video clips with Ken Burns camera motion...
+2026-12-10 23:16:42,754 [INFO] cricket_shorts.v3_engine: Rendered 5 video segments. Total visual duration: 45.95s
+2026-12-10 23:16:42,785 [INFO] cricket_shorts.sfx: Mixing 5 SFX cues into sound design bed: /home/runner/work/Cricket-Shorts/Cricket-Shorts/output/run_v3_3_unbelievable_legendary_cricketer_facts_20261210_231614/soundtrack_v3.aac
+2026-12-10 23:16:43,650 [INFO] cricket_shorts.v3_engine: Assembling final V3 Broadcast Short: output/videos/cricket_raaz_v3_3_unbelievable_legendary_cricketer_facts_20261210_231614.mp4
+2026-12-10 23:16:59,936 [INFO] cricket_shorts.qc: QC PASSED: 1080x1920 (9:16), Duration: 46.0s, 5 Moving Footage Scenes, Codecs: h264/aac, Size: 9.45MB, Font: Devanagari Verified
+2026-12-10 23:16:59,936 [INFO] cricket_shorts.v3_engine: ✓ Production V3 Short successfully generated in 'Crimson Obsidian' theme! Duration: 45.97s
+2026-12-10 23:16:59,936 [INFO] cricket_shorts.pre_publish_qc: Running Pre-Publish Quality Check for topic '3_unbelievable_legendary_cricketer_facts'...
+2026-12-10 23:16:59,982 [INFO] cricket_shorts.pre_publish_qc: ✓ Pre-Publish Quality Check PASSED for topic '3_unbelievable_legendary_cricketer_facts'. Duration: 46.0s, Size: 9.45MB.
+2026-12-10 23:17:00,097 [INFO] cricket_shorts.youtube_auth: YouTube OAuth token successfully refreshed.
+2026-12-10 23:17:00,098 [INFO] googleapiclient.discovery_cache: file_cache is only supported with oauth2client<4.0.0
+2026-12-10 23:17:01,446 [INFO] cricket_shorts.youtube_upload: Uploading '3 Shocking Facts About Cricket Legends 😱🏏 #Shorts #CricketRaaz': 52%
+2026-12-10 23:17:01,990 [INFO] cricket_shorts.youtube_upload: Upload success! Video ID: m7zVI2-3q3E (https://youtube.com/shorts/m7zVI2-3q3E)
+2026-12-10 23:17:01,994 [INFO] cricket_shorts.main: ✓ Topic '3_unbelievable_legendary_cricketer_facts' published live and persisted to registry & ledger: m7zVI2-3q3E
+2026-12-10 23:17:01,994 [INFO] cricket_shorts.main: V3 Short '3 Mind-Blowing Facts About Cricket Legends' produced. YouTube Status: Successfully scheduled on YouTube: https://youtube.com/shorts/m7zVI2-3q3E
+2026-12-10 23:17:02,007 [INFO] cricket_shorts.main: Daily production cycle completed. 1/1 shorts generated.

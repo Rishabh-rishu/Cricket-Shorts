@@ -2638,5 +2638,65 @@
     "dhash": "7978546465f59494",
     "role": "trophy",
     "timestamp": "2026-12-10 03:24:45"
+  },
+  {
+    "video_id": "3_unbelievable_legendary_cricketer_facts",
+    "topic": "3 Mind-Blowing Facts About Cricket Legends",
+    "scene_idx": 0,
+    "scene_name": "Opening Hook",
+    "player_name": "3 Mind-Blowing Facts About Cricket Legends",
+    "file_path": "/home/runner/work/Cricket-Shorts/Cricket-Shorts/assets/stadium_beams_clean.jpg",
+    "filename": "stadium_beams_clean.jpg",
+    "dhash": "ece8ececf0f8f0f0",
+    "role": "stadium",
+    "timestamp": "2026-12-10 23:16:31"
+  },
+  {
+    "video_id": "3_unbelievable_legendary_cricketer_facts",
+    "topic": "3 Mind-Blowing Facts About Cricket Legends",
+    "scene_idx": 1,
+    "scene_name": "Player Hero Poster",
+    "player_name": "Sanath Jayasuriya",
+    "file_path": "/home/runner/work/Cricket-Shorts/Cricket-Shorts/assets/player_portraits/sanath_jayasuriya.jpg",
+    "filename": "sanath_jayasuriya.jpg",
+    "dhash": "304e4ecc0f6b7352",
+    "role": "hero",
+    "timestamp": "2026-12-10 23:16:31"
+  },
+  {
+    "video_id": "3_unbelievable_legendary_cricketer_facts",
+    "topic": "3 Mind-Blowing Facts About Cricket Legends",
+    "scene_idx": 2,
+    "scene_name": "Record Stats",
+    "player_name": "Alec Stewart",
+    "file_path": "/home/runner/work/Cricket-Shorts/Cricket-Shorts/assets/player_portraits/alec_stewart.jpg",
+    "filename": "alec_stewart.jpg",
+    "dhash": "5476ce9e9da93172",
+    "role": "action",
+    "timestamp": "2026-12-10 23:16:31"
+  },
+  {
+    "video_id": "3_unbelievable_legendary_cricketer_facts",
+    "topic": "3 Mind-Blowing Facts About Cricket Legends",
+    "scene_idx": 3,
+    "scene_name": "Leaderboard",
+    "player_name": "Inzamam-ul-Haq",
+    "file_path": "/home/runner/work/Cricket-Shorts/Cricket-Shorts/assets/player_portraits/inzamam-ul-haq.jpg",
+    "filename": "inzamam-ul-haq.jpg",
+    "dhash": "9c9dd8c9e363c79d",
+    "role": "portrait",
+    "timestamp": "2026-12-10 23:16:31"
+  },
+  {
+    "video_id": "3_unbelievable_legendary_cricketer_facts",
+    "topic": "3 Mind-Blowing Facts About Cricket Legends",
+    "scene_idx": 4,
+    "scene_name": "Outro & Debate",
+    "player_name": "Historic Trophy",
+    "file_path": "/home/runner/work/Cricket-Shorts/Cricket-Shorts/assets/icc_world_cup_trophy.jpg",
+    "filename": "icc_world_cup_trophy.jpg",
+    "dhash": "7978546465f59494",
+    "role": "trophy",
+    "timestamp": "2026-12-10 23:16:31"
   }
 ]
