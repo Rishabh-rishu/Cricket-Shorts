@@ -1,0 +1,43 @@
+2026-12-10 03:23:32,384 [INFO] cricket_shorts.storyboard: Google Gemini API client initialized successfully.
+2026-12-10 03:23:32,385 [INFO] cricket_shorts.main: Starting broadcast production run for 1 unique cricket shorts.
+2026-12-10 03:23:32,385 [INFO] cricket_shorts.main: --- Selecting Unique Topic for Short 1/1 ---
+2026-12-10 03:23:32,386 [INFO] cricket_shorts.dedup_engine: Deduplication Engine: 40 published topics, 0 reserved.
+2026-12-10 03:23:32,386 [INFO] cricket_shorts.dedup_engine: All curated collections have been published or reserved. Triggering dynamic AI topic generator.
+2026-12-10 03:23:32,386 [INFO] cricket_shorts.main: All curated collections published or reserved. Triggering Gemini 3.8 Flash AI research engine...
+2026-12-10 03:23:32,387 [INFO] cricket_shorts.script_v3: Invoking Gemini 3.8 Flash for AI Topic Research (Attempt 1/3)...
+2026-12-10 03:23:32,412 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-10 03:24:26,680 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 200 OK"
+2026-12-10 03:24:26,689 [INFO] cricket_shorts.script_v3: ✓ Successfully generated topic using SDK (gemini-3.8-flash)
+2026-12-10 03:24:26,790 [INFO] cricket_shorts.dedup_engine: Topic '3 Shocking World Cup Facts' PASSED duplicate check (Max similarity: 0.39).
+2026-12-10 03:24:26,790 [INFO] cricket_shorts.script_v3: ✓ AI-generated topic '3 Shocking World Cup Facts' passed all deduplication checks!
+2026-12-10 03:24:26,804 [INFO] cricket_shorts.main: --- Producing Daily Broadcast Short 1/1: 'surprising_world_cup_facts_history' ('3 Shocking World Cup Facts') ---
+2026-12-10 03:24:26,804 [INFO] cricket_shorts.main: Starting V3 3-Connected-Facts production for collection 'surprising_world_cup_facts_history'...
+2026-12-10 03:24:26,816 [INFO] cricket_shorts.v3_engine: ==================================================================
+2026-12-10 03:24:26,816 [INFO] cricket_shorts.v3_engine: PRODUCTION V3 RENDERER: Starting Broadcast Pipeline for '3 Shocking World Cup Facts'
+2026-12-10 03:24:26,816 [INFO] cricket_shorts.v3_engine: ==================================================================
+2026-12-10 03:24:26,816 [INFO] cricket_shorts.v3_engine: Broadcast Theme: 'Crimson Obsidian' | Required Jersey Format: 'ODI'
+2026-12-10 03:24:26,817 [INFO] cricket_shorts.v3_engine: Synthesizing 5-segment narration (119 words)...
+2026-12-10 03:24:43,570 [INFO] cricket_shorts.voice: Edge-TTS synthesized successfully: /home/runner/work/Cricket-Shorts/Cricket-Shorts/output/run_v3_surprising_world_cup_facts_history_20261210_032426/raw_voice.mp3
+2026-12-10 03:24:43,570 [INFO] cricket_shorts.audio: Processing voice audio: /home/runner/work/Cricket-Shorts/Cricket-Shorts/output/run_v3_surprising_world_cup_facts_history_20261210_032426/raw_voice.mp3 -> /home/runner/work/Cricket-Shorts/Cricket-Shorts/output/run_v3_surprising_world_cup_facts_history_20261210_032426/voice_normalized.aac
+2026-12-10 03:24:45,121 [INFO] cricket_shorts.audio: Processed voice audio ready. Duration: 46.37s
+2026-12-10 03:24:45,121 [INFO] cricket_shorts.v3_engine: Voice synthesized & normalized to -16 LUFS. Total duration: 46.37s
+2026-12-10 03:24:45,599 [INFO] cricket_shorts.asset_registry: Registered 5 unique assets to persistent database (/home/runner/work/Cricket-Shorts/Cricket-Shorts/database/asset_usage_registry.json).
+2026-12-10 03:24:45,599 [INFO] cricket_shorts.v3_engine: Asset uniqueness status: APPROVED. PASSED: All scene visuals are 100% unique.
+2026-12-10 03:24:45,599 [INFO] cricket_shorts.v3_engine: Generating 5 full-screen broadcast graphics...
+2026-12-10 03:24:49,591 [INFO] cricket_shorts.v3_engine: ✓ All 5 broadcast scene graphics successfully rendered.
+2026-12-10 03:24:49,591 [INFO] cricket_shorts.v3_engine: Rendering 5 video clips with Ken Burns camera motion...
+2026-12-10 03:25:01,368 [INFO] cricket_shorts.v3_engine: Rendered 5 video segments. Total visual duration: 46.38s
+2026-12-10 03:25:01,404 [INFO] cricket_shorts.sfx: Mixing 5 SFX cues into sound design bed: /home/runner/work/Cricket-Shorts/Cricket-Shorts/output/run_v3_surprising_world_cup_facts_history_20261210_032426/soundtrack_v3.aac
+2026-12-10 03:25:02,819 [INFO] cricket_shorts.v3_engine: Assembling final V3 Broadcast Short: output/videos/cricket_raaz_v3_surprising_world_cup_facts_history_20261210_032426.mp4
+2026-12-10 03:25:28,829 [INFO] cricket_shorts.qc: QC PASSED: 1080x1920 (9:16), Duration: 46.4s, 5 Moving Footage Scenes, Codecs: h264/aac, Size: 10.23MB, Font: Devanagari Verified
+2026-12-10 03:25:28,829 [INFO] cricket_shorts.v3_engine: ✓ Production V3 Short successfully generated in 'Crimson Obsidian' theme! Duration: 46.39s
+2026-12-10 03:25:28,829 [INFO] cricket_shorts.pre_publish_qc: Running Pre-Publish Quality Check for topic 'surprising_world_cup_facts_history'...
+2026-12-10 03:25:28,887 [INFO] cricket_shorts.pre_publish_qc: ✓ Pre-Publish Quality Check PASSED for topic 'surprising_world_cup_facts_history'. Duration: 46.4s, Size: 10.23MB.
+2026-12-10 03:25:29,028 [INFO] cricket_shorts.youtube_auth: YouTube OAuth token successfully refreshed.
+2026-12-10 03:25:29,029 [INFO] googleapiclient.discovery_cache: file_cache is only supported with oauth2client<4.0.0
+2026-12-10 03:25:30,364 [INFO] cricket_shorts.youtube_upload: Uploading '3 Most Shocking World Cup Facts in History! 🤯 #Shorts #CricketRaaz': 48%
+2026-12-10 03:25:30,556 [INFO] cricket_shorts.youtube_upload: Uploading '3 Most Shocking World Cup Facts in History! 🤯 #Shorts #CricketRaaz': 97%
+2026-12-10 03:25:31,082 [INFO] cricket_shorts.youtube_upload: Upload success! Video ID: OgBzP9_OA6U (https://youtube.com/shorts/OgBzP9_OA6U)
+2026-12-10 03:25:31,089 [INFO] cricket_shorts.main: ✓ Topic 'surprising_world_cup_facts_history' published live and persisted to registry & ledger: OgBzP9_OA6U
+2026-12-10 03:25:31,089 [INFO] cricket_shorts.main: V3 Short '3 Shocking World Cup Facts' produced. YouTube Status: Successfully scheduled on YouTube: https://youtube.com/shorts/OgBzP9_OA6U
+2026-12-10 03:25:31,105 [INFO] cricket_shorts.main: Daily production cycle completed. 1/1 shorts generated.
