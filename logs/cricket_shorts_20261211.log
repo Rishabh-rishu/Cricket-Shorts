@@ -1,0 +1,28 @@
+2026-12-11 05:59:51,780 [INFO] cricket_shorts.storyboard: Google Gemini API client initialized successfully.
+2026-12-11 05:59:51,781 [INFO] cricket_shorts.main: Starting broadcast production run for 1 unique cricket shorts.
+2026-12-11 05:59:51,781 [INFO] cricket_shorts.main: --- Selecting Unique Topic for Short 1/1 ---
+2026-12-11 05:59:51,782 [INFO] cricket_shorts.dedup_engine: Deduplication Engine: 42 published topics, 0 reserved.
+2026-12-11 05:59:51,782 [INFO] cricket_shorts.dedup_engine: All curated collections have been published or reserved. Triggering dynamic AI topic generator.
+2026-12-11 05:59:51,782 [INFO] cricket_shorts.main: All curated collections published or reserved. Triggering Gemini 3.8 Flash AI research engine...
+2026-12-11 05:59:51,783 [INFO] cricket_shorts.script_v3: Invoking Gemini 3.8 Flash for AI Topic Research (Attempt 1/3)...
+2026-12-11 05:59:51,800 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-11 06:00:33,456 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 200 OK"
+2026-12-11 06:00:33,476 [INFO] cricket_shorts.script_v3: ✓ Successfully generated topic using SDK (gemini-3.8-flash)
+2026-12-11 06:00:33,537 [WARNING] cricket_shorts.dedup_engine: Topic '3 Bizarre International Cricket Incidents' REJECTED: [EXACT_TITLE_MATCH] Title '3 bizarre international cricket incidents' exactly matches published topic.
+2026-12-11 06:00:33,537 [WARNING] cricket_shorts.script_v3: Attempt 1 rejected by dedup engine: [EXACT_TITLE_MATCH] Title '3 bizarre international cricket incidents' exactly matches published topic. (similarity: 1.00). Retrying...
+2026-12-11 06:00:33,537 [INFO] cricket_shorts.script_v3: Invoking Gemini 3.8 Flash for AI Topic Research (Attempt 2/3)...
+2026-12-11 06:00:33,547 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-11 06:00:54,109 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 200 OK"
+2026-12-11 06:00:54,110 [INFO] cricket_shorts.script_v3: ✓ Successfully generated topic using SDK (gemini-3.8-flash)
+2026-12-11 06:00:54,182 [WARNING] cricket_shorts.dedup_engine: Topic '3 Bizarre International Cricket Incidents' REJECTED: [EXACT_TITLE_MATCH] Title '3 bizarre international cricket incidents' exactly matches published topic.
+2026-12-11 06:00:54,182 [WARNING] cricket_shorts.script_v3: Attempt 2 rejected by dedup engine: [EXACT_TITLE_MATCH] Title '3 bizarre international cricket incidents' exactly matches published topic. (similarity: 1.00). Retrying...
+2026-12-11 06:00:54,182 [INFO] cricket_shorts.script_v3: Invoking Gemini 3.8 Flash for AI Topic Research (Attempt 3/3)...
+2026-12-11 06:00:54,193 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-11 06:01:15,733 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 200 OK"
+2026-12-11 06:01:15,741 [INFO] cricket_shorts.script_v3: ✓ Successfully generated topic using SDK (gemini-3.8-flash)
+2026-12-11 06:01:15,814 [WARNING] cricket_shorts.dedup_engine: Topic '3 Craziest Incidents in International Cricket' REJECTED: [LEXICAL_SIMILARITY] High keyword overlap (0.46) with topic '3 Bizarre International Cricket Incidents'.
+2026-12-11 06:01:15,814 [WARNING] cricket_shorts.script_v3: Attempt 3 rejected by dedup engine: [LEXICAL_SIMILARITY] High keyword overlap (0.46) with topic '3 Bizarre International Cricket Incidents'. (similarity: 0.46). Retrying...
+2026-12-11 06:01:15,814 [ERROR] cricket_shorts.script_v3: Failed to generate unique AI topic after 3 attempts.
+2026-12-11 06:01:15,815 [ERROR] cricket_shorts.main: Failed to generate unique AI topic. Aborting production run to prevent duplicate publishing.
+2026-12-11 06:01:15,815 [INFO] cricket_shorts.main: Daily production cycle completed. 0/1 shorts generated.
+2026-12-11 06:01:15,834 [CRITICAL] cricket_shorts.main: Production pipeline failed to produce the requested short.
