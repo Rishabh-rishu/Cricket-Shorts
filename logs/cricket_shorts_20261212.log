@@ -1,0 +1,33 @@
+2026-12-12 05:59:20,811 [INFO] cricket_shorts.storyboard: Google Gemini API client initialized successfully.
+2026-12-12 05:59:20,811 [INFO] cricket_shorts.main: Starting broadcast production run for 1 unique cricket shorts.
+2026-12-12 05:59:20,811 [INFO] cricket_shorts.main: --- Selecting Unique Topic for Short 1/1 ---
+2026-12-12 05:59:20,812 [INFO] cricket_shorts.dedup_engine: Deduplication Engine: 42 published topics, 0 reserved.
+2026-12-12 05:59:20,812 [INFO] cricket_shorts.dedup_engine: All curated collections have been published or reserved. Triggering dynamic AI topic generator.
+2026-12-12 05:59:20,812 [INFO] cricket_shorts.main: All curated collections published or reserved. Triggering Gemini 3.8 Flash AI research engine...
+2026-12-12 05:59:20,813 [INFO] cricket_shorts.script_v3: Invoking Gemini 3.8 Flash for AI Topic Research (Attempt 1/3)...
+2026-12-12 05:59:20,831 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-12 05:59:22,313 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-12 05:59:22,314 [WARNING] cricket_shorts.script_v3: google-genai SDK call for gemini-3.8-flash (try 1/2) failed: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}. Retrying with backoff...
+2026-12-12 05:59:24,325 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-12 05:59:25,990 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-12 05:59:25,992 [WARNING] cricket_shorts.script_v3: google-genai SDK call for gemini-3.8-flash (try 2/2) failed: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}. Retrying with backoff...
+2026-12-12 05:59:33,821 [WARNING] cricket_shorts.script_v3: Gemini REST API error 503 on gemini-3.8-flash: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are u
+2026-12-12 05:59:33,821 [INFO] cricket_shorts.script_v3: Invoking Gemini 3.8 Flash for AI Topic Research (Attempt 2/3)...
+2026-12-12 05:59:33,832 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-12 06:00:17,831 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 200 OK"
+2026-12-12 06:00:17,837 [INFO] cricket_shorts.script_v3: ✓ Successfully generated topic using SDK (gemini-3.8-flash)
+2026-12-12 06:00:17,919 [WARNING] cricket_shorts.dedup_engine: Topic '3 Historic Cricket Stadium Wonders' REJECTED: [LEXICAL_SIMILARITY] High keyword overlap (0.39) with topic '3 Mind-Blowing Cricket Stadium Records'.
+2026-12-12 06:00:17,919 [WARNING] cricket_shorts.script_v3: Attempt 2 rejected by dedup engine: [LEXICAL_SIMILARITY] High keyword overlap (0.39) with topic '3 Mind-Blowing Cricket Stadium Records'. (similarity: 0.39). Retrying...
+2026-12-12 06:00:17,919 [INFO] cricket_shorts.script_v3: Invoking Gemini 3.8 Flash for AI Topic Research (Attempt 3/3)...
+2026-12-12 06:00:17,930 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-12 06:01:03,307 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 200 OK"
+2026-12-12 06:01:03,309 [INFO] cricket_shorts.script_v3: ✓ Successfully generated topic using SDK (gemini-3.8-flash)
+2026-12-12 06:01:03,389 [WARNING] cricket_shorts.dedup_engine: Topic '3 Mysterious Cricket Stadium Facts' REJECTED: [LEXICAL_SIMILARITY] High keyword overlap (0.56) with topic '3 Bizarre Cricket Stadium Facts'.
+2026-12-12 06:01:03,389 [WARNING] cricket_shorts.script_v3: Attempt 3 rejected by dedup engine: [LEXICAL_SIMILARITY] High keyword overlap (0.56) with topic '3 Bizarre Cricket Stadium Facts'. (similarity: 0.56). Retrying...
+2026-12-12 06:01:03,389 [ERROR] cricket_shorts.script_v3: Failed to generate unique AI topic after 3 attempts.
+2026-12-12 06:01:03,389 [ERROR] cricket_shorts.main: Failed to generate unique AI topic. Aborting production run to prevent duplicate publishing.
+2026-12-12 06:01:03,389 [INFO] cricket_shorts.main: Daily production cycle completed. 0/1 shorts generated.
+2026-12-12 06:01:03,407 [CRITICAL] cricket_shorts.main: Production pipeline failed to produce the requested short.
