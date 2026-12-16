@@ -26,3 +26,55 @@
 2026-12-16 02:34:43,864 [ERROR] cricket_shorts.main: Failed to generate unique AI topic. Aborting production run to prevent duplicate publishing.
 2026-12-16 02:34:43,864 [INFO] cricket_shorts.main: Daily production cycle completed. 0/1 shorts generated.
 2026-12-16 02:34:43,882 [CRITICAL] cricket_shorts.main: Production pipeline failed to produce the requested short.
+2026-12-16 06:00:56,022 [INFO] cricket_shorts.storyboard: Google Gemini API client initialized successfully.
+2026-12-16 06:00:56,023 [INFO] cricket_shorts.main: Starting broadcast production run for 1 unique cricket shorts.
+2026-12-16 06:00:56,023 [INFO] cricket_shorts.main: --- Selecting Unique Topic for Short 1/1 ---
+2026-12-16 06:00:56,024 [INFO] cricket_shorts.dedup_engine: Deduplication Engine: 43 published topics, 0 reserved.
+2026-12-16 06:00:56,024 [INFO] cricket_shorts.dedup_engine: All curated collections have been published or reserved. Triggering dynamic AI topic generator.
+2026-12-16 06:00:56,025 [INFO] cricket_shorts.main: All curated collections published or reserved. Triggering Gemini 3.8 Flash AI research engine...
+2026-12-16 06:00:56,025 [INFO] cricket_shorts.script_v3: Invoking Gemini 3.8 Flash for AI Topic Research (Attempt 1/3)...
+2026-12-16 06:00:56,049 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-16 06:00:57,409 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-16 06:00:57,410 [WARNING] cricket_shorts.script_v3: google-genai SDK call for gemini-3.8-flash (try 1/2) failed: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}. Retrying with backoff...
+2026-12-16 06:00:59,424 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-16 06:05:36,015 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 200 OK"
+2026-12-16 06:05:36,025 [INFO] cricket_shorts.script_v3: ✓ Successfully generated topic using SDK (gemini-3.8-flash)
+2026-12-16 06:05:36,118 [WARNING] cricket_shorts.dedup_engine: Topic '3 Shocking Facts About Cricket Legends' REJECTED: [EXACT_KEY_MATCH] Topic key 'legendary_cricketers_shocking_facts' was already published.
+2026-12-16 06:05:36,118 [WARNING] cricket_shorts.script_v3: Attempt 1 rejected by dedup engine: [EXACT_KEY_MATCH] Topic key 'legendary_cricketers_shocking_facts' was already published. (similarity: 1.00). Retrying...
+2026-12-16 06:05:36,118 [INFO] cricket_shorts.script_v3: Invoking Gemini 3.8 Flash for AI Topic Research (Attempt 2/3)...
+2026-12-16 06:05:36,132 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-16 06:09:48,548 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 200 OK"
+2026-12-16 06:09:48,550 [INFO] cricket_shorts.script_v3: ✓ Successfully generated topic using SDK (gemini-3.8-flash)
+2026-12-16 06:09:48,647 [INFO] cricket_shorts.dedup_engine: Topic '3 Unbelievable Feats of Legendary Cricketers' PASSED duplicate check (Max similarity: 0.35).
+2026-12-16 06:09:48,647 [INFO] cricket_shorts.script_v3: ✓ AI-generated topic '3 Unbelievable Feats of Legendary Cricketers' passed all deduplication checks!
+2026-12-16 06:09:48,652 [INFO] cricket_shorts.main: --- Producing Daily Broadcast Short 1/1: 'legendary_cricketers_unbelievable_feats' ('3 Unbelievable Feats of Legendary Cricketers') ---
+2026-12-16 06:09:48,652 [INFO] cricket_shorts.main: Starting V3 3-Connected-Facts production for collection 'legendary_cricketers_unbelievable_feats'...
+2026-12-16 06:09:48,663 [INFO] cricket_shorts.v3_engine: ==================================================================
+2026-12-16 06:09:48,664 [INFO] cricket_shorts.v3_engine: PRODUCTION V3 RENDERER: Starting Broadcast Pipeline for '3 Unbelievable Feats of Legendary Cricketers'
+2026-12-16 06:09:48,664 [INFO] cricket_shorts.v3_engine: ==================================================================
+2026-12-16 06:09:48,665 [INFO] cricket_shorts.v3_engine: Broadcast Theme: 'Crimson Obsidian' | Required Jersey Format: 'ODI'
+2026-12-16 06:09:48,665 [INFO] cricket_shorts.v3_engine: Synthesizing 5-segment narration (113 words)...
+2026-12-16 06:09:57,708 [INFO] cricket_shorts.voice: Edge-TTS synthesized successfully: /home/runner/work/Cricket-Shorts/Cricket-Shorts/output/run_v3_legendary_cricketers_unbelievable_feats_20261216_060948/raw_voice.mp3
+2026-12-16 06:09:57,708 [INFO] cricket_shorts.audio: Processing voice audio: /home/runner/work/Cricket-Shorts/Cricket-Shorts/output/run_v3_legendary_cricketers_unbelievable_feats_20261216_060948/raw_voice.mp3 -> /home/runner/work/Cricket-Shorts/Cricket-Shorts/output/run_v3_legendary_cricketers_unbelievable_feats_20261216_060948/voice_normalized.aac
+2026-12-16 06:09:59,218 [INFO] cricket_shorts.audio: Processed voice audio ready. Duration: 43.93s
+2026-12-16 06:09:59,218 [INFO] cricket_shorts.v3_engine: Voice synthesized & normalized to -16 LUFS. Total duration: 43.93s
+2026-12-16 06:09:59,795 [INFO] cricket_shorts.asset_registry: Registered 5 unique assets to persistent database (/home/runner/work/Cricket-Shorts/Cricket-Shorts/database/asset_usage_registry.json).
+2026-12-16 06:09:59,795 [INFO] cricket_shorts.v3_engine: Asset uniqueness status: APPROVED. PASSED: All scene visuals are 100% unique.
+2026-12-16 06:09:59,795 [INFO] cricket_shorts.v3_engine: Generating 5 full-screen broadcast graphics...
+2026-12-16 06:10:03,754 [INFO] cricket_shorts.v3_engine: ✓ All 5 broadcast scene graphics successfully rendered.
+2026-12-16 06:10:03,754 [INFO] cricket_shorts.v3_engine: Rendering 5 video clips with Ken Burns camera motion...
+2026-12-16 06:10:14,961 [INFO] cricket_shorts.v3_engine: Rendered 5 video segments. Total visual duration: 43.93s
+2026-12-16 06:10:14,998 [INFO] cricket_shorts.sfx: Mixing 5 SFX cues into sound design bed: /home/runner/work/Cricket-Shorts/Cricket-Shorts/output/run_v3_legendary_cricketers_unbelievable_feats_20261216_060948/soundtrack_v3.aac
+2026-12-16 06:10:16,210 [INFO] cricket_shorts.v3_engine: Assembling final V3 Broadcast Short: output/videos/cricket_raaz_v3_legendary_cricketers_unbelievable_feats_20261216_060948.mp4
+2026-12-16 06:10:41,477 [INFO] cricket_shorts.qc: QC PASSED: 1080x1920 (9:16), Duration: 44.0s, 5 Moving Footage Scenes, Codecs: h264/aac, Size: 10.61MB, Font: Devanagari Verified
+2026-12-16 06:10:41,478 [INFO] cricket_shorts.v3_engine: ✓ Production V3 Short successfully generated in 'Crimson Obsidian' theme! Duration: 43.96s
+2026-12-16 06:10:41,478 [INFO] cricket_shorts.pre_publish_qc: Running Pre-Publish Quality Check for topic 'legendary_cricketers_unbelievable_feats'...
+2026-12-16 06:10:41,534 [INFO] cricket_shorts.pre_publish_qc: ✓ Pre-Publish Quality Check PASSED for topic 'legendary_cricketers_unbelievable_feats'. Duration: 44.0s, Size: 10.61MB.
+2026-12-16 06:10:41,716 [INFO] cricket_shorts.youtube_auth: YouTube OAuth token successfully refreshed.
+2026-12-16 06:10:41,718 [INFO] googleapiclient.discovery_cache: file_cache is only supported with oauth2client<4.0.0
+2026-12-16 06:10:42,950 [INFO] cricket_shorts.youtube_upload: Uploading '3 Unbelievable Feats of Legendary Cricketers | #Shorts #CricketRaaz': 47%
+2026-12-16 06:10:43,191 [INFO] cricket_shorts.youtube_upload: Uploading '3 Unbelievable Feats of Legendary Cricketers | #Shorts #CricketRaaz': 94%
+2026-12-16 06:10:43,950 [INFO] cricket_shorts.youtube_upload: Upload success! Video ID: wzVMtStklRg (https://youtube.com/shorts/wzVMtStklRg)
+2026-12-16 06:10:43,956 [INFO] cricket_shorts.main: ✓ Topic 'legendary_cricketers_unbelievable_feats' published live and persisted to registry & ledger: wzVMtStklRg
+2026-12-16 06:10:43,956 [INFO] cricket_shorts.main: V3 Short '3 Unbelievable Feats of Legendary Cricketers' produced. YouTube Status: Successfully scheduled on YouTube: https://youtube.com/shorts/wzVMtStklRg
+2026-12-16 06:10:43,975 [INFO] cricket_shorts.main: Daily production cycle completed. 1/1 shorts generated.
