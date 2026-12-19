@@ -41,3 +41,34 @@
 2026-12-19 12:40:12,331 [INFO] cricket_shorts.main: ✓ Topic '3_impossible_player_milestones_cricket' published live and persisted to registry & ledger: kMW3siIEo78
 2026-12-19 12:40:12,331 [INFO] cricket_shorts.main: V3 Short '3 Untouchable Individual Cricket Milestones' produced. YouTube Status: Successfully scheduled on YouTube: https://youtube.com/shorts/kMW3siIEo78
 2026-12-19 12:40:12,345 [INFO] cricket_shorts.main: Daily production cycle completed. 1/1 shorts generated.
+2026-12-19 17:13:06,585 [INFO] cricket_shorts.storyboard: Google Gemini API client initialized successfully.
+2026-12-19 17:13:06,586 [INFO] cricket_shorts.main: Starting broadcast production run for 1 unique cricket shorts.
+2026-12-19 17:13:06,586 [INFO] cricket_shorts.main: --- Selecting Unique Topic for Short 1/1 ---
+2026-12-19 17:13:06,587 [INFO] cricket_shorts.dedup_engine: Deduplication Engine: 49 published topics, 0 reserved.
+2026-12-19 17:13:06,587 [INFO] cricket_shorts.dedup_engine: All curated collections have been published or reserved. Triggering dynamic AI topic generator.
+2026-12-19 17:13:06,587 [INFO] cricket_shorts.main: All curated collections published or reserved. Triggering Gemini 3.8 Flash AI research engine...
+2026-12-19 17:13:06,588 [INFO] cricket_shorts.script_v3: Invoking Gemini 3.8 Flash for AI Topic Research (Attempt 1/3)...
+2026-12-19 17:13:06,608 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-19 17:13:50,293 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 200 OK"
+2026-12-19 17:13:50,302 [INFO] cricket_shorts.script_v3: ✓ Successfully generated topic using SDK (gemini-3.8-flash)
+2026-12-19 17:13:50,374 [WARNING] cricket_shorts.dedup_engine: Topic '3 Bizarre International Cricket Incidents' REJECTED: [EXACT_TITLE_MATCH] Title '3 bizarre international cricket incidents' exactly matches published topic.
+2026-12-19 17:13:50,374 [WARNING] cricket_shorts.script_v3: Attempt 1 rejected by dedup engine: [EXACT_TITLE_MATCH] Title '3 bizarre international cricket incidents' exactly matches published topic. (similarity: 1.00). Retrying...
+2026-12-19 17:13:50,374 [INFO] cricket_shorts.script_v3: Invoking Gemini 3.8 Flash for AI Topic Research (Attempt 2/3)...
+2026-12-19 17:13:50,387 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-19 17:13:53,159 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-19 17:13:53,160 [WARNING] cricket_shorts.script_v3: google-genai SDK call for gemini-3.8-flash (try 1/2) failed: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}. Retrying with backoff...
+2026-12-19 17:13:55,174 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-19 17:15:07,187 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 200 OK"
+2026-12-19 17:15:07,189 [INFO] cricket_shorts.script_v3: ✓ Successfully generated topic using SDK (gemini-3.8-flash)
+2026-12-19 17:15:07,263 [WARNING] cricket_shorts.dedup_engine: Topic '3 Bizarre International Cricket Incidents' REJECTED: [EXACT_TITLE_MATCH] Title '3 bizarre international cricket incidents' exactly matches published topic.
+2026-12-19 17:15:07,263 [WARNING] cricket_shorts.script_v3: Attempt 2 rejected by dedup engine: [EXACT_TITLE_MATCH] Title '3 bizarre international cricket incidents' exactly matches published topic. (similarity: 1.00). Retrying...
+2026-12-19 17:15:07,263 [INFO] cricket_shorts.script_v3: Invoking Gemini 3.8 Flash for AI Topic Research (Attempt 3/3)...
+2026-12-19 17:15:07,275 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-19 17:16:59,495 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 200 OK"
+2026-12-19 17:16:59,502 [INFO] cricket_shorts.script_v3: ✓ Successfully generated topic using SDK (gemini-3.8-flash)
+2026-12-19 17:16:59,579 [WARNING] cricket_shorts.dedup_engine: Topic '3 Bizarre International Cricket Incidents' REJECTED: [EXACT_TITLE_MATCH] Title '3 bizarre international cricket incidents' exactly matches published topic.
+2026-12-19 17:16:59,579 [WARNING] cricket_shorts.script_v3: Attempt 3 rejected by dedup engine: [EXACT_TITLE_MATCH] Title '3 bizarre international cricket incidents' exactly matches published topic. (similarity: 1.00). Retrying...
+2026-12-19 17:16:59,579 [ERROR] cricket_shorts.script_v3: Failed to generate unique AI topic after 3 attempts.
+2026-12-19 17:16:59,579 [ERROR] cricket_shorts.main: Failed to generate unique AI topic. Aborting production run to prevent duplicate publishing.
+2026-12-19 17:16:59,579 [INFO] cricket_shorts.main: Daily production cycle completed. 0/1 shorts generated.
+2026-12-19 17:16:59,599 [CRITICAL] cricket_shorts.main: Production pipeline failed to produce the requested short.
