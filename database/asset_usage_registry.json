@@ -3178,5 +3178,65 @@
     "dhash": "7978546465f59494",
     "role": "trophy",
     "timestamp": "2026-12-20 12:49:16"
+  },
+  {
+    "video_id": "3_bizarre_hidden_rules_in_cricket_history",
+    "topic": "3 Shocking Hidden Rules in Cricket",
+    "scene_idx": 0,
+    "scene_name": "Opening Hook",
+    "player_name": "3 Shocking Hidden Rules in Cricket",
+    "file_path": "/home/runner/work/Cricket-Shorts/Cricket-Shorts/assets/stadium_beams_clean.jpg",
+    "filename": "stadium_beams_clean.jpg",
+    "dhash": "ece8ececf0f8f0f0",
+    "role": "stadium",
+    "timestamp": "2026-12-20 17:31:09"
+  },
+  {
+    "video_id": "3_bizarre_hidden_rules_in_cricket_history",
+    "topic": "3 Shocking Hidden Rules in Cricket",
+    "scene_idx": 1,
+    "scene_name": "Player Hero Poster",
+    "player_name": "Kevin Pietersen",
+    "file_path": "/home/runner/work/Cricket-Shorts/Cricket-Shorts/assets/player_portraits/kevin_pietersen.jpg",
+    "filename": "kevin_pietersen.jpg",
+    "dhash": "cccceccc8e8f3717",
+    "role": "hero",
+    "timestamp": "2026-12-20 17:31:09"
+  },
+  {
+    "video_id": "3_bizarre_hidden_rules_in_cricket_history",
+    "topic": "3 Shocking Hidden Rules in Cricket",
+    "scene_idx": 2,
+    "scene_name": "Record Stats",
+    "player_name": "Ravichandran Ashwin",
+    "file_path": "/home/runner/work/Cricket-Shorts/Cricket-Shorts/assets/player_portraits/ravichandran_ashwin.jpg",
+    "filename": "ravichandran_ashwin.jpg",
+    "dhash": "0e31b99931d35958",
+    "role": "action",
+    "timestamp": "2026-12-20 17:31:09"
+  },
+  {
+    "video_id": "3_bizarre_hidden_rules_in_cricket_history",
+    "topic": "3 Shocking Hidden Rules in Cricket",
+    "scene_idx": 3,
+    "scene_name": "Leaderboard",
+    "player_name": "Steve Waugh",
+    "file_path": "/home/runner/work/Cricket-Shorts/Cricket-Shorts/assets/player_portraits/steve_waugh.jpg",
+    "filename": "steve_waugh.jpg",
+    "dhash": "f8d3370f4dcce9b1",
+    "role": "portrait",
+    "timestamp": "2026-12-20 17:31:09"
+  },
+  {
+    "video_id": "3_bizarre_hidden_rules_in_cricket_history",
+    "topic": "3 Shocking Hidden Rules in Cricket",
+    "scene_idx": 4,
+    "scene_name": "Outro & Debate",
+    "player_name": "Historic Trophy",
+    "file_path": "/home/runner/work/Cricket-Shorts/Cricket-Shorts/assets/icc_world_cup_trophy.jpg",
+    "filename": "icc_world_cup_trophy.jpg",
+    "dhash": "7978546465f59494",
+    "role": "trophy",
+    "timestamp": "2026-12-20 17:31:09"
   }
 ]
