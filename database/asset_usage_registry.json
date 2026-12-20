@@ -3118,5 +3118,65 @@
     "dhash": "7978546465f59494",
     "role": "trophy",
     "timestamp": "2026-12-19 12:39:33"
+  },
+  {
+    "video_id": "3_impossible_career_milestones_cricket",
+    "topic": "3 Unbreakable Cricket Career Milestones",
+    "scene_idx": 0,
+    "scene_name": "Opening Hook",
+    "player_name": "3 Unbreakable Cricket Career Milestones",
+    "file_path": "/home/runner/work/Cricket-Shorts/Cricket-Shorts/assets/stadium_beams_clean.jpg",
+    "filename": "stadium_beams_clean.jpg",
+    "dhash": "ece8ececf0f8f0f0",
+    "role": "stadium",
+    "timestamp": "2026-12-20 12:49:16"
+  },
+  {
+    "video_id": "3_impossible_career_milestones_cricket",
+    "topic": "3 Unbreakable Cricket Career Milestones",
+    "scene_idx": 1,
+    "scene_name": "Player Hero Poster",
+    "player_name": "Wilfred Rhodes",
+    "file_path": "/home/runner/work/Cricket-Shorts/Cricket-Shorts/assets/player_portraits/wilfred_rhodes.jpg",
+    "filename": "wilfred_rhodes.jpg",
+    "dhash": "292430f8d8b4e0c8",
+    "role": "hero",
+    "timestamp": "2026-12-20 12:49:16"
+  },
+  {
+    "video_id": "3_impossible_career_milestones_cricket",
+    "topic": "3 Unbreakable Cricket Career Milestones",
+    "scene_idx": 2,
+    "scene_name": "Record Stats",
+    "player_name": "Sanath Jayasuriya",
+    "file_path": "/home/runner/work/Cricket-Shorts/Cricket-Shorts/assets/player_portraits/sanath_jayasuriya.jpg",
+    "filename": "sanath_jayasuriya.jpg",
+    "dhash": "304e4ecc0f6b7352",
+    "role": "action",
+    "timestamp": "2026-12-20 12:49:16"
+  },
+  {
+    "video_id": "3_impossible_career_milestones_cricket",
+    "topic": "3 Unbreakable Cricket Career Milestones",
+    "scene_idx": 3,
+    "scene_name": "Leaderboard",
+    "player_name": "Alastair Cook",
+    "file_path": "/home/runner/work/Cricket-Shorts/Cricket-Shorts/assets/player_portraits/alastair_cook.jpg",
+    "filename": "alastair_cook.jpg",
+    "dhash": "cd9e9f9e9bbb7eec",
+    "role": "portrait",
+    "timestamp": "2026-12-20 12:49:16"
+  },
+  {
+    "video_id": "3_impossible_career_milestones_cricket",
+    "topic": "3 Unbreakable Cricket Career Milestones",
+    "scene_idx": 4,
+    "scene_name": "Outro & Debate",
+    "player_name": "Historic Trophy",
+    "file_path": "/home/runner/work/Cricket-Shorts/Cricket-Shorts/assets/icc_world_cup_trophy.jpg",
+    "filename": "icc_world_cup_trophy.jpg",
+    "dhash": "7978546465f59494",
+    "role": "trophy",
+    "timestamp": "2026-12-20 12:49:16"
   }
 ]

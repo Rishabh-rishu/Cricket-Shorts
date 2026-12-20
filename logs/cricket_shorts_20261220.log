@@ -1,0 +1,53 @@
+2026-12-20 12:43:04,464 [INFO] cricket_shorts.storyboard: Google Gemini API client initialized successfully.
+2026-12-20 12:43:04,464 [INFO] cricket_shorts.main: Starting broadcast production run for 1 unique cricket shorts.
+2026-12-20 12:43:04,464 [INFO] cricket_shorts.main: --- Selecting Unique Topic for Short 1/1 ---
+2026-12-20 12:43:04,466 [INFO] cricket_shorts.dedup_engine: Deduplication Engine: 49 published topics, 0 reserved.
+2026-12-20 12:43:04,466 [INFO] cricket_shorts.dedup_engine: All curated collections have been published or reserved. Triggering dynamic AI topic generator.
+2026-12-20 12:43:04,466 [INFO] cricket_shorts.main: All curated collections published or reserved. Triggering Gemini 3.8 Flash AI research engine...
+2026-12-20 12:43:04,467 [INFO] cricket_shorts.script_v3: Invoking Gemini 3.8 Flash for AI Topic Research (Attempt 1/3)...
+2026-12-20 12:43:04,490 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-20 12:43:07,281 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-20 12:43:07,282 [WARNING] cricket_shorts.script_v3: google-genai SDK call for gemini-3.8-flash (try 1/2) failed: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}. Retrying with backoff...
+2026-12-20 12:43:09,296 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-20 12:46:18,152 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 200 OK"
+2026-12-20 12:46:18,163 [INFO] cricket_shorts.script_v3: ✓ Successfully generated topic using SDK (gemini-3.8-flash)
+2026-12-20 12:46:18,291 [WARNING] cricket_shorts.dedup_engine: Topic '3 Rare Cricket Career Milestones' REJECTED: [LEXICAL_SIMILARITY] High keyword overlap (0.41) with topic '3 Impossible Cricket Career Milestones'.
+2026-12-20 12:46:18,291 [WARNING] cricket_shorts.script_v3: Attempt 1 rejected by dedup engine: [LEXICAL_SIMILARITY] High keyword overlap (0.41) with topic '3 Impossible Cricket Career Milestones'. (similarity: 0.41). Retrying...
+2026-12-20 12:46:18,291 [INFO] cricket_shorts.script_v3: Invoking Gemini 3.8 Flash for AI Topic Research (Attempt 2/3)...
+2026-12-20 12:46:18,305 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-20 12:47:40,924 [WARNING] cricket_shorts.script_v3: google-genai SDK call for gemini-3.8-flash (try 1/2) failed: Server disconnected without sending a response.. Retrying with backoff...
+2026-12-20 12:47:42,938 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-20 12:48:47,953 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 200 OK"
+2026-12-20 12:48:47,954 [INFO] cricket_shorts.script_v3: ✓ Successfully generated topic using SDK (gemini-3.8-flash)
+2026-12-20 12:48:48,088 [INFO] cricket_shorts.dedup_engine: Topic '3 Unbreakable Cricket Career Milestones' PASSED duplicate check (Max similarity: 0.27).
+2026-12-20 12:48:48,088 [INFO] cricket_shorts.script_v3: ✓ AI-generated topic '3 Unbreakable Cricket Career Milestones' passed all deduplication checks!
+2026-12-20 12:48:48,092 [INFO] cricket_shorts.main: --- Producing Daily Broadcast Short 1/1: '3_impossible_career_milestones_cricket' ('3 Unbreakable Cricket Career Milestones') ---
+2026-12-20 12:48:48,092 [INFO] cricket_shorts.main: Starting V3 3-Connected-Facts production for collection '3_impossible_career_milestones_cricket'...
+2026-12-20 12:48:48,104 [INFO] cricket_shorts.v3_engine: ==================================================================
+2026-12-20 12:48:48,104 [INFO] cricket_shorts.v3_engine: PRODUCTION V3 RENDERER: Starting Broadcast Pipeline for '3 Unbreakable Cricket Career Milestones'
+2026-12-20 12:48:48,104 [INFO] cricket_shorts.v3_engine: ==================================================================
+2026-12-20 12:48:48,105 [INFO] cricket_shorts.v3_engine: Broadcast Theme: 'Crimson Obsidian' | Required Jersey Format: 'ODI'
+2026-12-20 12:48:48,105 [INFO] cricket_shorts.v3_engine: Synthesizing 5-segment narration (130 words)...
+2026-12-20 12:49:13,785 [INFO] cricket_shorts.voice: Edge-TTS synthesized successfully: /home/runner/work/Cricket-Shorts/Cricket-Shorts/output/run_v3_3_impossible_career_milestones_cricket_20261220_124848/raw_voice.mp3
+2026-12-20 12:49:13,785 [INFO] cricket_shorts.audio: Processing voice audio: /home/runner/work/Cricket-Shorts/Cricket-Shorts/output/run_v3_3_impossible_career_milestones_cricket_20261220_124848/raw_voice.mp3 -> /home/runner/work/Cricket-Shorts/Cricket-Shorts/output/run_v3_3_impossible_career_milestones_cricket_20261220_124848/voice_normalized.aac
+2026-12-20 12:49:15,915 [INFO] cricket_shorts.audio: Processed voice audio ready. Duration: 48.87s
+2026-12-20 12:49:15,915 [INFO] cricket_shorts.v3_engine: Voice synthesized & normalized to -16 LUFS. Total duration: 48.87s
+2026-12-20 12:49:16,365 [INFO] cricket_shorts.asset_registry: Registered 5 unique assets to persistent database (/home/runner/work/Cricket-Shorts/Cricket-Shorts/database/asset_usage_registry.json).
+2026-12-20 12:49:16,365 [INFO] cricket_shorts.v3_engine: Asset uniqueness status: APPROVED. PASSED: All scene visuals are 100% unique.
+2026-12-20 12:49:16,365 [INFO] cricket_shorts.v3_engine: Generating 5 full-screen broadcast graphics...
+2026-12-20 12:49:20,068 [INFO] cricket_shorts.v3_engine: ✓ All 5 broadcast scene graphics successfully rendered.
+2026-12-20 12:49:20,068 [INFO] cricket_shorts.v3_engine: Rendering 5 video clips with Ken Burns camera motion...
+2026-12-20 12:49:32,186 [INFO] cricket_shorts.v3_engine: Rendered 5 video segments. Total visual duration: 48.87s
+2026-12-20 12:49:32,221 [INFO] cricket_shorts.sfx: Mixing 5 SFX cues into sound design bed: /home/runner/work/Cricket-Shorts/Cricket-Shorts/output/run_v3_3_impossible_career_milestones_cricket_20261220_124848/soundtrack_v3.aac
+2026-12-20 12:49:33,750 [INFO] cricket_shorts.v3_engine: Assembling final V3 Broadcast Short: output/videos/cricket_raaz_v3_3_impossible_career_milestones_cricket_20261220_124848.mp4
+2026-12-20 12:50:00,000 [INFO] cricket_shorts.qc: QC PASSED: 1080x1920 (9:16), Duration: 48.9s, 5 Moving Footage Scenes, Codecs: h264/aac, Size: 9.37MB, Font: Devanagari Verified
+2026-12-20 12:50:00,001 [INFO] cricket_shorts.v3_engine: ✓ Production V3 Short successfully generated in 'Crimson Obsidian' theme! Duration: 48.87s
+2026-12-20 12:50:00,001 [INFO] cricket_shorts.pre_publish_qc: Running Pre-Publish Quality Check for topic '3_impossible_career_milestones_cricket'...
+2026-12-20 12:50:00,058 [INFO] cricket_shorts.pre_publish_qc: ✓ Pre-Publish Quality Check PASSED for topic '3_impossible_career_milestones_cricket'. Duration: 48.9s, Size: 9.37MB.
+2026-12-20 12:50:00,167 [INFO] cricket_shorts.youtube_auth: YouTube OAuth token successfully refreshed.
+2026-12-20 12:50:00,168 [INFO] googleapiclient.discovery_cache: file_cache is only supported with oauth2client<4.0.0
+2026-12-20 12:50:01,108 [INFO] cricket_shorts.youtube_upload: Uploading '3 Unbelievable Cricket Career Milestones #Shorts #CricketRaaz': 53%
+2026-12-20 12:50:01,667 [INFO] cricket_shorts.youtube_upload: Upload success! Video ID: o971VVvUAg0 (https://youtube.com/shorts/o971VVvUAg0)
+2026-12-20 12:50:01,673 [INFO] cricket_shorts.main: ✓ Topic '3_impossible_career_milestones_cricket' published live and persisted to registry & ledger: o971VVvUAg0
+2026-12-20 12:50:01,673 [INFO] cricket_shorts.main: V3 Short '3 Unbreakable Cricket Career Milestones' produced. YouTube Status: Successfully scheduled on YouTube: https://youtube.com/shorts/o971VVvUAg0
+2026-12-20 12:50:01,689 [INFO] cricket_shorts.main: Daily production cycle completed. 1/1 shorts generated.
