@@ -3538,5 +3538,65 @@
     "dhash": "7978546465f59494",
     "role": "trophy",
     "timestamp": "2026-12-29 20:29:11"
+  },
+  {
+    "video_id": "unique_cricket_stadium_wonders",
+    "topic": "3 Craziest Cricket Stadium Wonders",
+    "scene_idx": 0,
+    "scene_name": "Opening Hook",
+    "player_name": "3 Craziest Cricket Stadium Wonders",
+    "file_path": "/home/runner/work/Cricket-Shorts/Cricket-Shorts/assets/stadium_beams_clean.jpg",
+    "filename": "stadium_beams_clean.jpg",
+    "dhash": "ece8ececf0f8f0f0",
+    "role": "stadium",
+    "timestamp": "2026-12-30 19:48:00"
+  },
+  {
+    "video_id": "unique_cricket_stadium_wonders",
+    "topic": "3 Craziest Cricket Stadium Wonders",
+    "scene_idx": 1,
+    "scene_name": "Player Hero Poster",
+    "player_name": "Queenstown Events Centre",
+    "file_path": "/home/runner/work/Cricket-Shorts/Cricket-Shorts/assets/player_portraits/queenstown_events_centre.jpg",
+    "filename": "queenstown_events_centre.jpg",
+    "dhash": "f0664e44e2869ce0",
+    "role": "hero",
+    "timestamp": "2026-12-30 19:48:00"
+  },
+  {
+    "video_id": "unique_cricket_stadium_wonders",
+    "topic": "3 Craziest Cricket Stadium Wonders",
+    "scene_idx": 2,
+    "scene_name": "Record Stats",
+    "player_name": "Sharjah Cricket Stadium",
+    "file_path": "/home/runner/work/Cricket-Shorts/Cricket-Shorts/assets/player_portraits/sharjah_cricket_stadium.jpg",
+    "filename": "sharjah_cricket_stadium.jpg",
+    "dhash": "e098b9bdc8f0a0f4",
+    "role": "action",
+    "timestamp": "2026-12-30 19:48:00"
+  },
+  {
+    "video_id": "unique_cricket_stadium_wonders",
+    "topic": "3 Craziest Cricket Stadium Wonders",
+    "scene_idx": 3,
+    "scene_name": "Leaderboard",
+    "player_name": "Basin Reserve Wellington",
+    "file_path": "/home/runner/work/Cricket-Shorts/Cricket-Shorts/assets/player_portraits/ab_de_villiers.jpg",
+    "filename": "ab_de_villiers.jpg",
+    "dhash": "72d0d2c211305868",
+    "role": "portrait",
+    "timestamp": "2026-12-30 19:48:00"
+  },
+  {
+    "video_id": "unique_cricket_stadium_wonders",
+    "topic": "3 Craziest Cricket Stadium Wonders",
+    "scene_idx": 4,
+    "scene_name": "Outro & Debate",
+    "player_name": "Historic Trophy",
+    "file_path": "/home/runner/work/Cricket-Shorts/Cricket-Shorts/assets/icc_world_cup_trophy.jpg",
+    "filename": "icc_world_cup_trophy.jpg",
+    "dhash": "7978546465f59494",
+    "role": "trophy",
+    "timestamp": "2026-12-30 19:48:00"
   }
 ]

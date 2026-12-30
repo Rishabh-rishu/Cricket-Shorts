@@ -41,3 +41,46 @@
 2026-12-30 14:36:40,840 [ERROR] cricket_shorts.main: Failed to generate unique AI topic. Aborting production run to prevent duplicate publishing.
 2026-12-30 14:36:40,840 [INFO] cricket_shorts.main: Daily production cycle completed. 0/1 shorts generated.
 2026-12-30 14:36:40,868 [CRITICAL] cricket_shorts.main: Production pipeline failed to produce the requested short.
+2026-12-30 19:45:39,485 [INFO] cricket_shorts.storyboard: Google Gemini API client initialized successfully.
+2026-12-30 19:45:39,485 [INFO] cricket_shorts.main: Starting broadcast production run for 1 unique cricket shorts.
+2026-12-30 19:45:39,485 [INFO] cricket_shorts.main: --- Selecting Unique Topic for Short 1/1 ---
+2026-12-30 19:45:39,487 [INFO] cricket_shorts.dedup_engine: Deduplication Engine: 56 published topics, 0 reserved.
+2026-12-30 19:45:39,487 [INFO] cricket_shorts.dedup_engine: All curated collections have been published or reserved. Triggering dynamic AI topic generator.
+2026-12-30 19:45:39,487 [INFO] cricket_shorts.main: All curated collections published or reserved. Triggering Gemini 3.8 Flash AI research engine...
+2026-12-30 19:45:39,488 [INFO] cricket_shorts.script_v3: Invoking Gemini 3.8 Flash for AI Topic Research (Attempt 1/3)...
+2026-12-30 19:45:39,515 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-30 19:47:46,141 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 200 OK"
+2026-12-30 19:47:46,151 [INFO] cricket_shorts.script_v3: ✓ Successfully generated topic using SDK (gemini-3.8-flash)
+2026-12-30 19:47:46,311 [INFO] cricket_shorts.dedup_engine: Topic '3 Craziest Cricket Stadium Wonders' PASSED duplicate check (Max similarity: 0.38).
+2026-12-30 19:47:46,311 [INFO] cricket_shorts.script_v3: ✓ AI-generated topic '3 Craziest Cricket Stadium Wonders' passed all deduplication checks!
+2026-12-30 19:47:46,317 [INFO] cricket_shorts.main: --- Producing Daily Broadcast Short 1/1: 'unique_cricket_stadium_wonders' ('3 Craziest Cricket Stadium Wonders') ---
+2026-12-30 19:47:46,317 [INFO] cricket_shorts.main: Starting V3 3-Connected-Facts production for collection 'unique_cricket_stadium_wonders'...
+2026-12-30 19:47:46,335 [INFO] cricket_shorts.v3_engine: ==================================================================
+2026-12-30 19:47:46,335 [INFO] cricket_shorts.v3_engine: PRODUCTION V3 RENDERER: Starting Broadcast Pipeline for '3 Craziest Cricket Stadium Wonders'
+2026-12-30 19:47:46,335 [INFO] cricket_shorts.v3_engine: ==================================================================
+2026-12-30 19:47:46,336 [INFO] cricket_shorts.v3_engine: Broadcast Theme: 'Crimson Obsidian' | Required Jersey Format: 'ODI'
+2026-12-30 19:47:46,336 [INFO] cricket_shorts.v3_engine: Synthesizing 5-segment narration (116 words)...
+2026-12-30 19:47:58,696 [INFO] cricket_shorts.voice: Edge-TTS synthesized successfully: /home/runner/work/Cricket-Shorts/Cricket-Shorts/output/run_v3_unique_cricket_stadium_wonders_20261230_194746/raw_voice.mp3
+2026-12-30 19:47:58,696 [INFO] cricket_shorts.audio: Processing voice audio: /home/runner/work/Cricket-Shorts/Cricket-Shorts/output/run_v3_unique_cricket_stadium_wonders_20261230_194746/raw_voice.mp3 -> /home/runner/work/Cricket-Shorts/Cricket-Shorts/output/run_v3_unique_cricket_stadium_wonders_20261230_194746/voice_normalized.aac
+2026-12-30 19:48:00,271 [INFO] cricket_shorts.audio: Processed voice audio ready. Duration: 46.81s
+2026-12-30 19:48:00,271 [INFO] cricket_shorts.v3_engine: Voice synthesized & normalized to -16 LUFS. Total duration: 46.81s
+2026-12-30 19:48:00,671 [INFO] cricket_shorts.asset_registry: Registered 5 unique assets to persistent database (/home/runner/work/Cricket-Shorts/Cricket-Shorts/database/asset_usage_registry.json).
+2026-12-30 19:48:00,671 [INFO] cricket_shorts.v3_engine: Asset uniqueness status: APPROVED. PASSED: All scene visuals are 100% unique.
+2026-12-30 19:48:00,671 [INFO] cricket_shorts.v3_engine: Generating 5 full-screen broadcast graphics...
+2026-12-30 19:48:05,185 [INFO] cricket_shorts.v3_engine: ✓ All 5 broadcast scene graphics successfully rendered.
+2026-12-30 19:48:05,185 [INFO] cricket_shorts.v3_engine: Rendering 5 video clips with Ken Burns camera motion...
+2026-12-30 19:48:17,228 [INFO] cricket_shorts.v3_engine: Rendered 5 video segments. Total visual duration: 46.81s
+2026-12-30 19:48:17,268 [INFO] cricket_shorts.sfx: Mixing 5 SFX cues into sound design bed: /home/runner/work/Cricket-Shorts/Cricket-Shorts/output/run_v3_unique_cricket_stadium_wonders_20261230_194746/soundtrack_v3.aac
+2026-12-30 19:48:18,726 [INFO] cricket_shorts.v3_engine: Assembling final V3 Broadcast Short: output/videos/cricket_raaz_v3_unique_cricket_stadium_wonders_20261230_194746.mp4
+2026-12-30 19:48:45,609 [INFO] cricket_shorts.qc: QC PASSED: 1080x1920 (9:16), Duration: 46.8s, 5 Moving Footage Scenes, Codecs: h264/aac, Size: 10.33MB, Font: Devanagari Verified
+2026-12-30 19:48:45,609 [INFO] cricket_shorts.v3_engine: ✓ Production V3 Short successfully generated in 'Crimson Obsidian' theme! Duration: 46.80s
+2026-12-30 19:48:45,609 [INFO] cricket_shorts.pre_publish_qc: Running Pre-Publish Quality Check for topic 'unique_cricket_stadium_wonders'...
+2026-12-30 19:48:45,669 [INFO] cricket_shorts.pre_publish_qc: ✓ Pre-Publish Quality Check PASSED for topic 'unique_cricket_stadium_wonders'. Duration: 46.8s, Size: 10.33MB.
+2026-12-30 19:48:45,756 [INFO] cricket_shorts.youtube_auth: YouTube OAuth token successfully refreshed.
+2026-12-30 19:48:45,757 [INFO] googleapiclient.discovery_cache: file_cache is only supported with oauth2client<4.0.0
+2026-12-30 19:48:46,862 [INFO] cricket_shorts.youtube_upload: Uploading '3 Craziest Cricket Stadiums in History! 🏟️ #Shorts #CricketRaaz': 48%
+2026-12-30 19:48:46,980 [INFO] cricket_shorts.youtube_upload: Uploading '3 Craziest Cricket Stadiums in History! 🏟️ #Shorts #CricketRaaz': 96%
+2026-12-30 19:48:47,368 [INFO] cricket_shorts.youtube_upload: Upload success! Video ID: -hlFm6Jvr_A (https://youtube.com/shorts/-hlFm6Jvr_A)
+2026-12-30 19:48:47,373 [INFO] cricket_shorts.main: ✓ Topic 'unique_cricket_stadium_wonders' published live and persisted to registry & ledger: -hlFm6Jvr_A
+2026-12-30 19:48:47,373 [INFO] cricket_shorts.main: V3 Short '3 Craziest Cricket Stadium Wonders' produced. YouTube Status: Successfully scheduled on YouTube: https://youtube.com/shorts/-hlFm6Jvr_A
+2026-12-30 19:48:47,391 [INFO] cricket_shorts.main: Daily production cycle completed. 1/1 shorts generated.
