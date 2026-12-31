@@ -1,0 +1,54 @@
+2026-12-31 14:46:31,888 [INFO] cricket_shorts.storyboard: Google Gemini API client initialized successfully.
+2026-12-31 14:46:31,888 [INFO] cricket_shorts.main: Starting broadcast production run for 1 unique cricket shorts.
+2026-12-31 14:46:31,888 [INFO] cricket_shorts.main: --- Selecting Unique Topic for Short 1/1 ---
+2026-12-31 14:46:31,890 [INFO] cricket_shorts.dedup_engine: Deduplication Engine: 57 published topics, 0 reserved.
+2026-12-31 14:46:31,890 [INFO] cricket_shorts.dedup_engine: All curated collections have been published or reserved. Triggering dynamic AI topic generator.
+2026-12-31 14:46:31,890 [INFO] cricket_shorts.main: All curated collections published or reserved. Triggering Gemini 3.8 Flash AI research engine...
+2026-12-31 14:46:31,891 [INFO] cricket_shorts.script_v3: Invoking Gemini 3.8 Flash for AI Topic Research (Attempt 1/3)...
+2026-12-31 14:46:31,913 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-31 14:46:48,832 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 200 OK"
+2026-12-31 14:46:48,839 [INFO] cricket_shorts.script_v3: ✓ Successfully generated topic using SDK (gemini-3.8-flash)
+2026-12-31 14:46:48,848 [WARNING] cricket_shorts.dedup_engine: Topic '3 Unbelievable IPL All-Time Records' REJECTED: [PLAYER_RECORD_COLLISION] Shares player and specific record stat ('alzarri joseph', '12') with published short.
+2026-12-31 14:46:48,848 [WARNING] cricket_shorts.script_v3: Attempt 1 rejected by dedup engine: [PLAYER_RECORD_COLLISION] Shares player and specific record stat ('alzarri joseph', '12') with published short. (similarity: 0.90). Retrying...
+2026-12-31 14:46:48,848 [INFO] cricket_shorts.script_v3: Invoking Gemini 3.8 Flash for AI Topic Research (Attempt 2/3)...
+2026-12-31 14:46:48,858 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-31 14:47:23,678 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 200 OK"
+2026-12-31 14:47:23,680 [INFO] cricket_shorts.script_v3: ✓ Successfully generated topic using SDK (gemini-3.8-flash)
+2026-12-31 14:47:23,717 [WARNING] cricket_shorts.dedup_engine: Topic '3 Unbelievable IPL Records' REJECTED: [EXACT_TITLE_MATCH] Title '3 unbelievable ipl records' exactly matches published topic.
+2026-12-31 14:47:23,717 [WARNING] cricket_shorts.script_v3: Attempt 2 rejected by dedup engine: [EXACT_TITLE_MATCH] Title '3 unbelievable ipl records' exactly matches published topic. (similarity: 1.00). Retrying...
+2026-12-31 14:47:23,717 [INFO] cricket_shorts.script_v3: Invoking Gemini 3.8 Flash for AI Topic Research (Attempt 3/3)...
+2026-12-31 14:47:23,727 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-31 14:49:07,675 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 200 OK"
+2026-12-31 14:49:07,677 [INFO] cricket_shorts.script_v3: ✓ Successfully generated topic using SDK (gemini-3.8-flash)
+2026-12-31 14:49:07,781 [INFO] cricket_shorts.dedup_engine: Topic '3 Unbelievable IPL World Records' PASSED duplicate check (Max similarity: 0.30).
+2026-12-31 14:49:07,782 [INFO] cricket_shorts.script_v3: ✓ AI-generated topic '3 Unbelievable IPL World Records' passed all deduplication checks!
+2026-12-31 14:49:07,785 [INFO] cricket_shorts.main: --- Producing Daily Broadcast Short 1/1: 'unbelievable_ipl_records_historic_trio' ('3 Unbelievable IPL World Records') ---
+2026-12-31 14:49:07,785 [INFO] cricket_shorts.main: Starting V3 3-Connected-Facts production for collection 'unbelievable_ipl_records_historic_trio'...
+2026-12-31 14:49:07,794 [INFO] cricket_shorts.v3_engine: ==================================================================
+2026-12-31 14:49:07,794 [INFO] cricket_shorts.v3_engine: PRODUCTION V3 RENDERER: Starting Broadcast Pipeline for '3 Unbelievable IPL World Records'
+2026-12-31 14:49:07,794 [INFO] cricket_shorts.v3_engine: ==================================================================
+2026-12-31 14:49:07,795 [INFO] cricket_shorts.v3_engine: Broadcast Theme: 'Neon Cyber' | Required Jersey Format: 'T20'
+2026-12-31 14:49:07,795 [INFO] cricket_shorts.v3_engine: Synthesizing 5-segment narration (120 words)...
+2026-12-31 14:49:27,643 [INFO] cricket_shorts.voice: Edge-TTS synthesized successfully: /home/runner/work/Cricket-Shorts/Cricket-Shorts/output/run_v3_unbelievable_ipl_records_historic_trio_20261231_144907/raw_voice.mp3
+2026-12-31 14:49:27,644 [INFO] cricket_shorts.audio: Processing voice audio: /home/runner/work/Cricket-Shorts/Cricket-Shorts/output/run_v3_unbelievable_ipl_records_historic_trio_20261231_144907/raw_voice.mp3 -> /home/runner/work/Cricket-Shorts/Cricket-Shorts/output/run_v3_unbelievable_ipl_records_historic_trio_20261231_144907/voice_normalized.aac
+2026-12-31 14:49:28,978 [INFO] cricket_shorts.audio: Processed voice audio ready. Duration: 47.43s
+2026-12-31 14:49:28,978 [INFO] cricket_shorts.v3_engine: Voice synthesized & normalized to -16 LUFS. Total duration: 47.43s
+2026-12-31 14:49:29,520 [INFO] cricket_shorts.asset_registry: Registered 5 unique assets to persistent database (/home/runner/work/Cricket-Shorts/Cricket-Shorts/database/asset_usage_registry.json).
+2026-12-31 14:49:29,520 [INFO] cricket_shorts.v3_engine: Asset uniqueness status: APPROVED. PASSED: All scene visuals are 100% unique.
+2026-12-31 14:49:29,520 [INFO] cricket_shorts.v3_engine: Generating 5 full-screen broadcast graphics...
+2026-12-31 14:49:32,570 [INFO] cricket_shorts.v3_engine: ✓ All 5 broadcast scene graphics successfully rendered.
+2026-12-31 14:49:32,570 [INFO] cricket_shorts.v3_engine: Rendering 5 video clips with Ken Burns camera motion...
+2026-12-31 14:49:42,415 [INFO] cricket_shorts.v3_engine: Rendered 5 video segments. Total visual duration: 47.43s
+2026-12-31 14:49:42,445 [INFO] cricket_shorts.sfx: Mixing 5 SFX cues into sound design bed: /home/runner/work/Cricket-Shorts/Cricket-Shorts/output/run_v3_unbelievable_ipl_records_historic_trio_20261231_144907/soundtrack_v3.aac
+2026-12-31 14:49:43,475 [INFO] cricket_shorts.v3_engine: Assembling final V3 Broadcast Short: output/videos/cricket_raaz_v3_unbelievable_ipl_records_historic_trio_20261231_144907.mp4
+2026-12-31 14:50:04,063 [INFO] cricket_shorts.qc: QC PASSED: 1080x1920 (9:16), Duration: 47.4s, 5 Moving Footage Scenes, Codecs: h264/aac, Size: 9.46MB, Font: Devanagari Verified
+2026-12-31 14:50:04,063 [INFO] cricket_shorts.v3_engine: ✓ Production V3 Short successfully generated in 'Neon Cyber' theme! Duration: 47.43s
+2026-12-31 14:50:04,063 [INFO] cricket_shorts.pre_publish_qc: Running Pre-Publish Quality Check for topic 'unbelievable_ipl_records_historic_trio'...
+2026-12-31 14:50:04,108 [INFO] cricket_shorts.pre_publish_qc: ✓ Pre-Publish Quality Check PASSED for topic 'unbelievable_ipl_records_historic_trio'. Duration: 47.4s, Size: 9.46MB.
+2026-12-31 14:50:04,214 [INFO] cricket_shorts.youtube_auth: YouTube OAuth token successfully refreshed.
+2026-12-31 14:50:04,215 [INFO] googleapiclient.discovery_cache: file_cache is only supported with oauth2client<4.0.0
+2026-12-31 14:50:05,397 [INFO] cricket_shorts.youtube_upload: Uploading 'IPL के 3 सबसे नामुमकिन रिकॉर्ड्स! ⚡ #Shorts #CricketRaaz': 52%
+2026-12-31 14:50:05,868 [INFO] cricket_shorts.youtube_upload: Upload success! Video ID: jp1BFrX80Ng (https://youtube.com/shorts/jp1BFrX80Ng)
+2026-12-31 14:50:05,874 [INFO] cricket_shorts.main: ✓ Topic 'unbelievable_ipl_records_historic_trio' published live and persisted to registry & ledger: jp1BFrX80Ng
+2026-12-31 14:50:05,875 [INFO] cricket_shorts.main: V3 Short '3 Unbelievable IPL World Records' produced. YouTube Status: Successfully scheduled on YouTube: https://youtube.com/shorts/jp1BFrX80Ng
+2026-12-31 14:50:05,890 [INFO] cricket_shorts.main: Daily production cycle completed. 1/1 shorts generated.
