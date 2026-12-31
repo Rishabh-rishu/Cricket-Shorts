@@ -52,3 +52,31 @@
 2026-12-31 14:50:05,874 [INFO] cricket_shorts.main: ✓ Topic 'unbelievable_ipl_records_historic_trio' published live and persisted to registry & ledger: jp1BFrX80Ng
 2026-12-31 14:50:05,875 [INFO] cricket_shorts.main: V3 Short '3 Unbelievable IPL World Records' produced. YouTube Status: Successfully scheduled on YouTube: https://youtube.com/shorts/jp1BFrX80Ng
 2026-12-31 14:50:05,890 [INFO] cricket_shorts.main: Daily production cycle completed. 1/1 shorts generated.
+2026-12-31 20:00:33,897 [INFO] cricket_shorts.storyboard: Google Gemini API client initialized successfully.
+2026-12-31 20:00:33,897 [INFO] cricket_shorts.main: Starting broadcast production run for 1 unique cricket shorts.
+2026-12-31 20:00:33,897 [INFO] cricket_shorts.main: --- Selecting Unique Topic for Short 1/1 ---
+2026-12-31 20:00:33,899 [INFO] cricket_shorts.dedup_engine: Deduplication Engine: 58 published topics, 0 reserved.
+2026-12-31 20:00:33,899 [INFO] cricket_shorts.dedup_engine: All curated collections have been published or reserved. Triggering dynamic AI topic generator.
+2026-12-31 20:00:33,899 [INFO] cricket_shorts.main: All curated collections published or reserved. Triggering Gemini 3.8 Flash AI research engine...
+2026-12-31 20:00:33,900 [INFO] cricket_shorts.script_v3: Invoking Gemini 3.8 Flash for AI Topic Research (Attempt 1/3)...
+2026-12-31 20:00:33,924 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-31 20:01:10,437 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 200 OK"
+2026-12-31 20:01:10,447 [INFO] cricket_shorts.script_v3: ✓ Successfully generated topic using SDK (gemini-3.8-flash)
+2026-12-31 20:01:10,597 [WARNING] cricket_shorts.dedup_engine: Topic '3 Shocking Historic Cricket Records' REJECTED: [LEXICAL_SIMILARITY] High keyword overlap (0.50) with topic '3 Shocking Forgotten Historic Test Records'.
+2026-12-31 20:01:10,597 [WARNING] cricket_shorts.script_v3: Attempt 1 rejected by dedup engine: [LEXICAL_SIMILARITY] High keyword overlap (0.50) with topic '3 Shocking Forgotten Historic Test Records'. (similarity: 0.50). Retrying...
+2026-12-31 20:01:10,597 [INFO] cricket_shorts.script_v3: Invoking Gemini 3.8 Flash for AI Topic Research (Attempt 2/3)...
+2026-12-31 20:01:10,611 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-31 20:01:41,170 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 200 OK"
+2026-12-31 20:01:41,173 [INFO] cricket_shorts.script_v3: ✓ Successfully generated topic using SDK (gemini-3.8-flash)
+2026-12-31 20:01:41,324 [WARNING] cricket_shorts.dedup_engine: Topic '3 Shocking Forgotten Historic Cricket Feats' REJECTED: [LEXICAL_SIMILARITY] High keyword overlap (0.47) with topic '3 Shocking Forgotten Cricket History Facts'.
+2026-12-31 20:01:41,324 [WARNING] cricket_shorts.script_v3: Attempt 2 rejected by dedup engine: [LEXICAL_SIMILARITY] High keyword overlap (0.47) with topic '3 Shocking Forgotten Cricket History Facts'. (similarity: 0.47). Retrying...
+2026-12-31 20:01:41,324 [INFO] cricket_shorts.script_v3: Invoking Gemini 3.8 Flash for AI Topic Research (Attempt 3/3)...
+2026-12-31 20:01:41,338 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-31 20:02:22,182 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 200 OK"
+2026-12-31 20:02:22,185 [INFO] cricket_shorts.script_v3: ✓ Successfully generated topic using SDK (gemini-3.8-flash)
+2026-12-31 20:02:22,299 [WARNING] cricket_shorts.dedup_engine: Topic '3 Forgotten Historic Cricket Records' REJECTED: [EXACT_TITLE_MATCH] Title '3 forgotten historic cricket records' exactly matches published topic.
+2026-12-31 20:02:22,299 [WARNING] cricket_shorts.script_v3: Attempt 3 rejected by dedup engine: [EXACT_TITLE_MATCH] Title '3 forgotten historic cricket records' exactly matches published topic. (similarity: 1.00). Retrying...
+2026-12-31 20:02:22,299 [ERROR] cricket_shorts.script_v3: Failed to generate unique AI topic after 3 attempts.
+2026-12-31 20:02:22,299 [ERROR] cricket_shorts.main: Failed to generate unique AI topic. Aborting production run to prevent duplicate publishing.
+2026-12-31 20:02:22,299 [INFO] cricket_shorts.main: Daily production cycle completed. 0/1 shorts generated.
+2026-12-31 20:02:22,323 [CRITICAL] cricket_shorts.main: Production pipeline failed to produce the requested short.
